@@ -1,0 +1,68 @@
+/*=====================================================
+    CUSTOM FOOTER - FULL WIDTH STYLING
+    Created: July 15, 2026
+    Updated: July 16, 2026
+    Purpose: Make footer span full width of viewport
+======================================================*/
+
+/* Make footer sections full width */
+#footer-part {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+#footer-part .footer-top,
+#footer-part .footer-copyright {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Keep content container but allow full width background */
+#footer-part .footer-top {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+#footer-part .footer-copyright {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* Ensure container stretches to edges on large screens */
+@media (min-width: 1200px) {
+    #footer-part .container {
+        max-width: 100%;
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+}
+
+@media (min-width: 1400px) {
+    #footer-part .container {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+}
+
+@media (min-width: 1600px) {
+    #footer-part .container {
+        padding-left: 150px;
+        padding-right: 150px;
+    }
+}
+
+/* Prevent horizontal scroll */
+body {
+    overflow-x: hidden;
+}
+
+/* Ensure parent containers don't restrict footer width */
+#footer-part * {
+    box-sizing: border-box;
+}
